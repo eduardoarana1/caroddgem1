@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Caroplane — Carolina Arana | Multimedia Designer & Motion Graphics Specialist</title>
+  <meta name="description" content="Portfolio of Carolina Arana (Caroplane), Multimedia Designer & Motion Graphics Specialist based on the Gold Coast, QLD, Australia." />
+
+  <!-- Google Fonts: Source Code Pro / Variable (Normal & Italic) + Montserrat Medium (500) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Source+Code+Pro:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css">
+   <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" aria-label="Caroplane Home">
+        <span class="brand-badge">
+          <img src="img/carop_-18.png">
+          <svg width="24" height="24" aria-hidden="true">
+            <use href="#motif-8-concave" fill="#f4f4f4" />
+          </svg>
+        </span>
+        <div>
+          <div class="brand-title">CAROPLANE //</div>
+          <div class="brand-sub">CAROLINA ARANA</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About &amp; Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#contact" class="btn btn-peach header-cta-desktop">
+        <span>Let's Collaborate</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+
+      <button type="button" id="mobileMenuBtn" class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">
+        <svg id="burgerIcon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg id="closeIcon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="display:none">
+          <path stroke-linecap="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+     <!-- Mobile Navigation Drawer -->
+    <nav id="mobileDrawer" class="mobile-drawer" aria-label="Mobile Navigation">
+      <a href="#projects" class="mobile-link">01 // Projects Gallery</a>
+      <a href="#about" class="mobile-link">02 // About &amp; Stack</a>
+      <a href="#contact" class="mobile-link">03 // Contact</a>
+      <a href="#contact" class="mobile-link" style="background-color:var(--color-peach);text-align:center;">Let's Collaborate ↗</a>
+    </nav>
+  </header>
+
+</head>
+
+
+<body>
+
+    <!-- =====================================================================
+       2. HERO / HOME SECTION (Grainy Purple-to-Peach Mesh + Geometric Collage)
+  ====================================================================== -->
+  <section id="top" class="hero-section grain-mesh-bg">
+    <div class="container hero-grid">
+      
+      <!-- Left: Value Proposition Panel -->
+      <div class="hero-card-panel">
+        <div class="location-pill">
+          <span class="olive-dot" aria-hidden="true"></span>
+          <span>Gold Coast, QLD, Australia • Bilingual (EN / ES)</span>
+        </div>
+
+        <h1 class="hero-headline">
+          Kinetic Visuals, <em>Brand Systems</em> &amp; Multimedia Storytelling.
+        </h1>
+
+        <p class="hero-desc">
+          I’m <strong>Carolina Arana (Caroplane)</strong> &nbsp;a Multimedia Designer &amp; Motion Graphics Specialist with 8+ years of experience crafting motion graphics, 2D/3D animation, digital campaigns, and brand identity for studios and brands across Australia, Mexico, New Zealand, and the US.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-purple">
+            <span>Explore Projects</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+          <a href="#contact" class="btn btn-peach">
+            <span>Start a Project</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="hero-metrics">
+          <div>
+            <div class="metric-val">8+ Yrs</div>
+            <div class="metric-label">Multimedia &amp; Motion</div>
+          </div>
+          <div>
+            <div class="metric-val purple">4 Markets</div>
+            <div class="metric-label">AU • MX • NZ • US</div>
+          </div>
+          <div>
+            <div class="metric-val olive">EN / ES</div>
+            <div class="metric-label">Bilingual Delivery</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Showreel Facade + Uploaded Geometric Brand Vector Collage -->
+      <div class="hero-visual-wrap">
+        <!-- Motif 1: Nested Concentric Diamond/Star (#97a11c) -->
+        <div class="motif-float-tl anim-float" aria-hidden="true">
+          <svg width="68" height="76"><use href="#motif-concentric-star" /></svg>
+        </div>
+
+        <!-- Motif 5: 18-Point Solid Starburst (#26085e) -->
+        <div class="motif-float-tr anim-spin" aria-hidden="true">
+          <svg width="70" height="70"><use href="#motif-18-solid" fill="#26085e" /></svg>
+        </div>
+
+        <!-- Motif 6: Rounded Clover Outline (#eb9a71) -->
+        <div class="motif-float-bl anim-spin-rev" aria-hidden="true">
+          <svg width="66" height="66"><use href="#motif-clover-outline" /></svg>
+        </div>
+
+        <!-- Motif 2: Four-Petal Geometric Cross-Flower (#97a11c) -->
+        <div class="motif-float-br anim-float" aria-hidden="true">
+          <svg width="68" height="68"><use href="#motif-cross-flower" /></svg>
+        </div>
+
+        <!-- Interactive Showreel Card (Zero heavy video loaded until clicked!) -->
+        <div
+          class="showreel-card"
+          role="button"
+          tabindex="0"
+          onclick="openCaseStudy('kinetic-showreel-2026')"
+          onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCaseStudy('kinetic-showreel-2026');}"
+        > 
+        
+          <div class="window-bar">
+            <div class="window-dots" aria-hidden="true">
+              <span style="background:#eb9a71"></span>
+              <span style="background:#97a11c"></span>
+              <span style="background:#8b62cc"></span>
+            </div>
+            
+            <span>
+              
+            </span>
+          </div>
+
+          <div class="showreel-thumb">
+            <!-- PLACEHOLDER THUMBNAIL: Replace with your Showreel cover frame -->
+            <img
+              src="https://placehold.co/960x600/26085e/eb9a71?text=KINETIC+SHOWREEL+2026+%2F%2F+00:45"
+              alt="Caroplane Kinetic Showreel 2026 Preview"
+            />
+            <div class="showreel-overlay">
+              <video controls>
+          <source src="video/reel_multimedia_arana_2026.mp4" type="video/mp4" />
+        </video>
+              <!-- <div class="play-circle">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" style="margin-left:3px">
+                  <path d="M8 5v14l11-7z" />
+                </svg>                
+              </div> -->
+             <!-- <span style="margin-top:0.75rem;font-family:var(--font-code);font-size:0.74rem;color:#f4f4f4;background:rgba(38,8,94,0.85);padding:0.3rem 0.85rem;border-radius:999px;border:1px solid #eb9a71">
+                Click to Launch Lazy-Loaded Reel
+              </span> -->
+            </div>
+          </div>
+
+          <div class="showreel-caption">
+            <div>
+              <div style="font-family:var(--font-code);font-size:0.72rem;font-weight:700;color:var(--color-purple);text-transform:uppercase;">
+                Featured Showreel • 1080p HD
+              </div>
+              <div style="font-family:var(--font-code);font-weight:700;font-size:0.98rem;color:var(--color-indigo);">
+                2D/3D Motion, Kinetic Type &amp; Brand Films
+              </div>
+            </div>
+            <span style="font-family:var(--font-code);font-size:0.76rem;font-weight:700;background:var(--color-offwhite);border:1.5px solid var(--color-indigo);padding:0.25rem 0.6rem;border-radius:6px;">
+              00:45
+            </span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Decorative Geometric Ribbon -->
+  <div class="ribbon-bar" aria-hidden="true">
+    <div class="container ribbon-track">
+      <span class="ribbon-item">
+        <svg width="16" height="16"><use href="#motif-8-concave" fill="#eb9a71" /></svg>
+        After Effects &amp; Cinema 4D
+      </span>
+      <span class="ribbon-item">
+        <svg width="16" height="16"><use href="#motif-8-concave" fill="#97a11c" /></svg>
+        Brand Identity &amp; Print Collateral
+      </span>
+      <span class="ribbon-item">
+        <svg width="16" height="16"><use href="#motif-8-concave" fill="#8b62cc" /></svg>
+        Reels, TikTok &amp; Kinetic Typography
+      </span>
+      <span class="ribbon-item">
+        <svg width="16" height="16"><use href="#motif-8-concave" fill="#eb9a71" /></svg>
+        Figma, HubSpot CMS &amp; EDM
+      </span>
+    </div>
+  </div>
+
+<!-- =====================================================================
+       3. FILTERABLE MULTIMEDIA GALLERY (#projects)
+  ====================================================================== -->
+  <section id="projects" class="section-pad reveal">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="eyebrow">
+            <svg width="16" height="16"><use href="#motif-8-concave" fill="#8b62cc" /></svg>
+            <span>Selected Works &amp; Case Studies</span>
+          </div>
+          <h2 class="section-title">Multimedia <em>Gallery</em></h2>
+        </div>
+        <p style="max-width:44ch;font-size:0.94rem;color:rgba(38,8,94,0.82);">
+          Filter by creative discipline or software stack. Click any card to inspect the challenge, process, outcome, and lazy-loaded media asset.
+        </p>
+      </div>
+
+      <!-- Primary Category Filter Tabs -->
+      <div class="category-bar" role="tablist" aria-label="Filter projects by category">
+        <button type="button" class="cat-btn is-active" data-category="all">
+          All Work (<span id="totalCount">8</span>)
+        </button>
+        <button type="button" class="cat-btn" data-category="Motion & Video">
+          Motion &amp; Video
+        </button>
+        <button type="button" class="cat-btn" data-category="Digital & Campaign">
+          Digital &amp; Campaign
+        </button>
+        <button type="button" class="cat-btn" data-category="Design & Print">
+          Design &amp; Print
+        </button>
+      </div>
+
+      <!-- Secondary Skill/Tool Tag Filter Pills -->
+      <div class="tool-filter-bar" aria-label="Filter projects by tool">
+        <span class="tool-filter-label">Filter by Tool:</span>
+        <button type="button" class="tool-pill-btn is-active" data-tool="all">All Tools</button>
+        <button type="button" class="tool-pill-btn" data-tool="After Effects">After Effects</button>
+        <button type="button" class="tool-pill-btn" data-tool="Cinema 4D">Cinema 4D</button>
+        <button type="button" class="tool-pill-btn" data-tool="Premiere Pro">Premiere Pro</button>
+        <button type="button" class="tool-pill-btn" data-tool="CapCut">CapCut</button>
+        <button type="button" class="tool-pill-btn" data-tool="HubSpot CMS">HubSpot CMS</button>
+        <button type="button" class="tool-pill-btn" data-tool="Figma">Figma</button>
+        <button type="button" class="tool-pill-btn" data-tool="Illustrator">Illustrator</button>
+        <button type="button" class="tool-pill-btn" data-tool="InDesign">InDesign</button>
+        <button type="button" class="tool-pill-btn" data-tool="Canva">Canva</button>
+      </div>
+
+      <!-- Responsive Card Grid -->
+      <div id="projectsGrid" class="projects-grid"></div>
+
+      <!-- Empty Filter State -->
+      <div id="emptyState" class="empty-state">
+        <svg width="48" height="48" style="margin:0 auto 0.75rem"><use href="#motif-16-outline" /></svg>
+        <h3 style="font-family:var(--font-code);font-weight:800;font-size:1.2rem;margin-bottom:0.4rem;">
+          No projects match this exact filter combination.
+        </h3>
+        <p style="font-size:0.9rem;color:rgba(38,8,94,0.75);margin-bottom:1.25rem;">
+          Reset your tool or category selection to view the full multimedia archive.
+        </p>
+        <button type="button" class="btn btn-purple" onclick="resetFilters()">
+          Reset All Filters
+        </button>
+      </div>
+    </div>
+  </section>
+
+ <!-- =====================================================================
+       4. ABOUT ME & CORE CAPABILITIES (#about)
+  ====================================================================== -->
+  <section id="about" class="section-pad about-section reveal">
+    <div class="container">
+      <div class="about-grid">
+        
+        <!-- Left: Biography Card -->
+        <div class="bio-card">
+          <svg width="44" height="44" style="position:absolute;top:-18px;right:-14px" aria-hidden="true">
+            <use href="#motif-8-concave" fill="#eb9a71" />
+          </svg>
+
+          <div class="bio-header">
+            <!-- PLACEHOLDER AVATAR: Replace src with Carolina's portrait URL -->
+            <img
+              src="https://placehold.co/180x180/8b62cc/f4f4f4?text=CA"
+              alt="Carolina Arana Portrait Placeholder"
+              class="bio-avatar"
+              loading="lazy"
+            />
+            <div>
+              <div style="font-family:var(--font-code);font-size:0.74rem;font-weight:700;color:var(--color-purple);text-transform:uppercase;">
+                About Me // Caroplane
+              </div>
+              <h2 style="font-family:var(--font-code);font-weight:800;font-size:1.55rem;line-height:1.15;">
+                Carolina Arana
+              </h2>
+              <div style="font-family:var(--font-code);font-style:italic;font-size:0.78rem;color:var(--color-olive);font-weight:700;">
+                Gold Coast, QLD • Australia
+              </div>
+            </div>
+          </div>
+
+          <p style="font-size:0.93rem;margin-bottom:0.9rem;color:rgba(38,8,94,0.9);">
+            I am a Gold Coast-based <strong>Multimedia &amp; Graphic Designer</strong> with 8+ years of cross-market experience bridging kinetic motion design, tactile print craft, and performance-driven digital campaigns.
+          </p>
+          <p style="font-size:0.9rem;color:rgba(38,8,94,0.82);">
+            Combining formal training in Graphic Design and Cinema 4D Motion Graphics with Marketing &amp; Communication strategy, I partner with creative studios, agencies, and brands in both <strong>English and Spanish</strong>.
+          </p>
+
+          <div class="bio-credentials">
+            <div class="cred-item">
+              <span style="color:var(--color-olive);font-weight:800;">✦</span>
+              <span><strong>Marketing &amp; Communication</strong> — Gold Coast, Australia</span>
+            </div>
+            <div class="cred-item">
+              <span style="color:var(--color-purple);font-weight:800;">✦</span>
+              <span><strong>Cinema 4D Motion Graphics Specialization</strong> — Escena Animation School</span>
+            </div>
+            <div class="cred-item">
+              <span style="color:var(--color-peach);font-weight:800;">✦</span>
+              <span><strong>Bachelor’s Degree in Graphic Design</strong> — UNITEC</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: 4-Pillar Core Skills & Tools Matrix -->
+        <div>
+          <div class="eyebrow">
+            <svg width="16" height="16"><use href="#motif-16-outline" /></svg>
+            <span>Core Skills, Software &amp; Workflow</span>
+          </div>
+          <h3 class="section-title">Capabilities &amp; <em>Tech Stack</em></h3>
+
+          <div class="pillars-grid">
+            <!-- Pillar 1: Motion & Video -->
+            <div class="pillar-card">
+              <div class="pillar-top">
+                <h4 class="pillar-title">Motion &amp; Video</h4>
+                <span class="pillar-num" style="background:var(--color-purple);color:#fff;">01</span>
+              </div>
+              <div class="skill-pills">
+                <span class="skill-pill core">After Effects</span>
+                <span class="skill-pill core">Premiere Pro</span>
+                <span class="skill-pill core">Cinema 4D</span>
+                <span class="skill-pill core">CapCut</span>
+                <span class="skill-pill">Motion Graphics</span>
+                <span class="skill-pill">2D Animation</span>
+                <span class="skill-pill">Kinetic Typography</span>
+                <span class="skill-pill">Motion Infographics</span>
+                <span class="skill-pill">Video Editing</span>
+                <span class="skill-pill">Storyboarding</span>
+                <span class="skill-pill">Short-Form Social Video (Reels/TikTok)</span>
+              </div>
+            </div>
+
+            <!-- Pillar 2: Digital & Campaign -->
+            <div class="pillar-card">
+              <div class="pillar-top">
+                <h4 class="pillar-title">Digital &amp; Campaign</h4>
+                <span class="pillar-num" style="background:var(--color-peach);color:var(--color-indigo);">02</span>
+              </div>
+              <div class="skill-pills">
+                <span class="skill-pill core">Figma (Layout)</span>
+                <span class="skill-pill core">HubSpot CMS</span>
+                <span class="skill-pill core">Canva</span>
+                <span class="skill-pill">Social Media Content</span>
+                <span class="skill-pill">Social Campaign Design</span>
+                <span class="skill-pill">Email Templates (EDM)</span>
+                <span class="skill-pill">Web Visual Layouts</span>
+                <span class="skill-pill">Digital Banners</span>
+                <span class="skill-pill">Campaign Art Direction</span>
+              </div>
+            </div>
+
+            <!-- Pillar 3: Design & Print -->
+            <div class="pillar-card">
+              <div class="pillar-top">
+                <h4 class="pillar-title">Design &amp; Print</h4>
+                <span class="pillar-num" style="background:var(--color-olive);color:#fff;">03</span>
+              </div>
+              <div class="skill-pills">
+                <span class="skill-pill core">Illustrator</span>
+                <span class="skill-pill core">Photoshop</span>
+                <span class="skill-pill core">InDesign</span>
+                <span class="skill-pill">Adobe Creative Cloud</span>
+                <span class="skill-pill">Brand Identity &amp; Style Guides</span>
+                <span class="skill-pill">Packaging</span>
+                <span class="skill-pill">Stationery &amp; Print Collateral</span>
+                <span class="skill-pill">Print-Ready Artwork</span>
+              </div>
+            </div>
+
+            <!-- Pillar 4: Ways of Working -->
+            <div class="pillar-card">
+              <div class="pillar-top">
+                <h4 class="pillar-title">Ways of Working</h4>
+                <span class="pillar-num" style="background:var(--color-indigo);color:#fff;">04</span>
+              </div>
+              <div class="skill-pills">
+                <span class="skill-pill">Supplier &amp; Printer Liaison</span>
+                <span class="skill-pill">Multi-Project Coordination</span>
+                <span class="skill-pill">Cross-Team Collaboration</span>
+                <span class="skill-pill">Deadline-Driven</span>
+                <span class="skill-pill">Detail-Oriented</span>
+                <span class="skill-pill core" style="background:rgba(151,161,28,0.18);">Bilingual (English/Spanish)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Services & Collaboration Formats Banner -->
+      <div class="collab-banner grain-mesh-bg">
+        <div style="position:relative;z-index:2;">
+          <span style="display:inline-block;font-family:var(--font-code);font-size:0.72rem;font-weight:800;background:var(--color-indigo);color:var(--color-peach);padding:0.28rem 0.75rem;border-radius:999px;margin-bottom:0.6rem;">
+            COLLABORATION FORMATS
+          </span>
+          <h4 style="font-family:var(--font-code);font-weight:800;font-size:1.45rem;line-height:1.2;color:var(--color-indigo);">
+            Services &amp; Studio Support
+          </h4>
+        </div>
+
+        <div class="collab-box">
+          <div style="font-family:var(--font-code);font-weight:700;font-size:0.88rem;color:var(--color-peach);margin-bottom:0.35rem;">
+            01 // Retainer Motion &amp; Social Packs
+          </div>
+          <p style="font-size:0.82rem;color:rgba(244,244,244,0.92);">
+            Monthly Reels/TikTok edits, kinetic typography templates, and campaign art direction for growing brands.
+          </p>
+        </div>
+
+        <div class="collab-box">
+          <div style="font-family:var(--font-code);font-weight:700;font-size:0.88rem;color:var(--color-peach);margin-bottom:0.35rem;">
+            02 // Brand, Print &amp; Studio Overflow
+          </div>
+          <p style="font-size:0.82rem;color:rgba(244,244,244,0.92);">
+            End-to-end brand guides, packaging, HubSpot/EDM layouts, or in-house studio support on the Gold Coast.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+ <!-- =====================================================================
+       5. CONTACT SECTION (#contact)
+  ====================================================================== -->
+  <section id="contact" class="section-pad reveal">
+    <div class="container">
+      <div class="contact-shell">
+        
+        <!-- Left Dark Indigo Panel -->
+        <div class="contact-sidebar">
+          <svg width="135" height="135" style="position:absolute;bottom:-28px;right:-24px;opacity:0.22;pointer-events:none" aria-hidden="true">
+            <use href="#motif-16-outline" />
+          </svg>
+
+          <div>
+            <div style="font-family:var(--font-code);font-size:0.76rem;font-weight:700;color:var(--color-peach);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:0.6rem;">
+              ✦ Get In Touch
+            </div>
+            <h2 style="font-family:var(--font-code);font-weight:800;font-size:clamp(1.65rem,3vw,2.25rem);line-height:1.18;margin-bottom:0.85rem;">
+              Let’s build something <em style="color:var(--color-peach);">memorable</em>.
+            </h2>
+            <p style="font-size:0.9rem;color:rgba(244,244,244,0.82);margin-bottom:1.35rem;">
+              Available for multimedia campaigns, motion graphics production, brand identity projects, and studio roles on the Gold Coast, QLD or remote.
+            </p>
+
+            <!-- Visible One-Click Copyable Email -->
+            <div>
+              <span style="font-family:var(--font-code);font-size:0.72rem;text-transform:uppercase;color:rgba(244,244,244,0.65);">
+                Direct Email Address
+              </span>
+              <div class="email-copy-box">
+                <a href="mailto:caro.arana44@gmail.com" class="email-link">caro.arana44@gmail.com</a>
+                <button type="button" onclick="copyEmail()" class="btn btn-peach" style="padding:0.42rem 0.8rem;font-size:0.74rem;">
+                  Copy
+                </button>
+              </div>
+              <div id="copyToast" style="display:none;font-family:var(--font-code);font-size:0.74rem;color:var(--color-olive);margin-top:0.4rem;font-weight:700;">
+                ✓ Email copied to clipboard!
+              </div>
+            </div>
+          </div>
+
+          <!-- Social & Multimedia Platform Links -->
+          <div>
+            <span style="font-family:var(--font-code);font-size:0.72rem;text-transform:uppercase;color:rgba(244,244,244,0.65);">
+              Multimedia &amp; Social Platforms
+            </span>
+            <div class="social-grid">
+              <a href="https://www.behance.net/kropy44c988" target="_blank" rel="noopener noreferrer" class="social-tile">
+                <span>Behance</span>
+                <span>↗</span>
+              </a>
+              <!-- PLACEHOLDER LINK: Replace href with your LinkedIn profile URL -->
+              <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" data-placeholder="INSERT_LINKEDIN_URL" class="social-tile">
+                <span>LinkedIn</span>
+                <span>↗</span>
+              </a>
+              <!-- PLACEHOLDER LINK: Replace href with your YouTube showreel/channel URL -->
+              <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" data-placeholder="INSERT_YOUTUBE_URL" class="social-tile">
+                <span>YouTube</span>
+                <span>↗</span>
+              </a>
+              <!-- PLACEHOLDER LINK: Replace href with your Instagram handle URL -->
+              <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" data-placeholder="INSERT_INSTAGRAM_URL" class="social-tile">
+                <span>Instagram</span>
+                <span>↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Interactive Form -->
+        <div class="contact-form-wrap">
+          <form id="contactForm" novalidate>
+            <div class="form-row-2">
+              <div class="field-group">
+                <label for="fName" class="field-label">Your Name *</label>
+                <input type="text" id="fName" class="field-input" placeholder="e.g. Jordan Taylor" required />
+              </div>
+              <div class="field-group">
+                <label for="fEmail" class="field-label">Email Address *</label>
+                <input type="email" id="fEmail" class="field-input" placeholder="jordan@studio.com.au" required />
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="fType" class="field-label">Project Type</label>
+              <select id="fType" class="field-select">
+                <option value="Motion Graphics & Video">Motion Graphics &amp; Video (2D/3D, Reels, Infographics)</option>
+                <option value="Digital & Social Campaign">Digital &amp; Social Campaign / EDM / HubSpot / Figma</option>
+                <option value="Brand Identity & Print">Brand Identity, Packaging &amp; Print Collateral</option>
+                <option value="Studio Role / Retainer">Studio Overflow / Retainer / In-House Role</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label for="fMessage" class="field-label">Project Details or Message *</label>
+              <textarea id="fMessage" rows="4" class="field-textarea" placeholder="Share your project scope, timeline, or collaboration idea..." required></textarea>
+            </div>
+
+            <div id="formFeedback" class="form-feedback" role="status"></div>
+
+            <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;">
+              <button type="submit" class="btn btn-purple">
+                <span>Send Message</span>
+                <span aria-hidden="true">↗</span>
+              </button>
+              <span style="font-family:var(--font-code);font-size:0.74rem;color:rgba(38,8,94,0.68);">
+                Gold Coast, QLD • Replies within 24–48h
+              </span>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       FOOTER
+  ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div style="display:flex;align-items:center;gap:0.6rem;">
+        <svg width="18" height="18" aria-hidden="true"><use href="#motif-8-concave" fill="#8b62cc" /></svg>
+        <strong>CAROPLANE</strong>
+        <span style="color:rgba(38,8,94,0.72);">© 2026 Carolina Arana • Gold Coast, Australia</span>
+      </div>
+      <div style="display:flex;gap:1.25rem;font-weight:700;">
+        <a href="#top">Top ↑</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">Capabilities</a>
+        <a href="https://www.behance.net/kropy44c988" target="_blank" rel="noopener noreferrer">Behance</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       LAZY-LOADED CASE STUDY MODAL (Media injected ONLY on open)
+  ====================================================================== -->
+  <div id="caseModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div style="display:flex;align-items:center;gap:0.65rem;flex-wrap:wrap;">
+          <span id="mCatBadge" style="font-family:var(--font-code);font-size:0.72rem;font-weight:800;background:var(--color-purple);color:#fff;padding:0.25rem 0.65rem;border-radius:999px;">
+            Category
+          </span>
+          <span id="mFormatBadge" style="font-family:var(--font-code);font-size:0.72rem;color:var(--color-peach);">
+            FORMAT
+          </span>
+        </div>
+        <button type="button" class="modal-close-btn" onclick="closeCaseStudy()" aria-label="Close Case Study">
+          ✕
+        </button>
+      </div>
+
+      <div class="modal-scroll-area">
+        <div>
+          <h3 id="mTitle" style="font-family:var(--font-code);font-weight:800;font-size:clamp(1.35rem,2.8vw,2rem);line-height:1.2;color:var(--color-indigo);"></h3>
+          <p id="mRoleClient" style="font-family:var(--font-code);font-style:italic;font-size:0.84rem;color:var(--color-purple);font-weight:700;margin-top:0.35rem;"></p>
+        </div>
+
+        <!-- On-Demand Media Player Container (Cleared on modal close) -->
+        <div id="mMediaStage" class="modal-media-stage"></div>
+
+        <!-- Concise Case Study Narrative -->
+        <div class="case-study-trio">
+          <div class="cs-block">
+            <span class="cs-label" style="color:var(--color-purple);">01 // The Challenge</span>
+            <p id="mChallenge" style="font-size:0.86rem;color:rgba(38,8,94,0.88);"></p>
+          </div>
+          <div class="cs-block">
+            <span class="cs-label" style="color:var(--color-peach);background:var(--color-indigo);display:inline-block;padding:0.1rem 0.45rem;border-radius:4px;">02 // The Process</span>
+            <p id="mProcess" style="font-size:0.86rem;color:rgba(38,8,94,0.88);"></p>
+          </div>
+          <div class="cs-block">
+            <span class="cs-label" style="color:var(--color-olive);">03 // The Outcome</span>
+            <p id="mOutcome" style="font-size:0.86rem;color:rgba(38,8,94,0.88);"></p>
+          </div>
+        </div>
+
+        <!-- Tools & Ways of Working Tags -->
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;padding-top:0.85rem;border-top:2px solid rgba(38,8,94,0.12);">
+          <div>
+            <div style="font-family:var(--font-code);font-size:0.72rem;font-weight:700;color:rgba(38,8,94,0.65);margin-bottom:0.4rem;">
+              TOOLS &amp; WAYS OF WORKING
+            </div>
+            <div id="mTagsRow" style="display:flex;flex-wrap:wrap;gap:0.4rem;"></div>
+          </div>
+          <a href="#contact" onclick="closeCaseStudy()" class="btn btn-peach">
+            <span>Discuss Similar Work</span>
+            <span>→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+<script src="lazy.js"></script>
+
+ </body>
+</html>   
+
+
+
+
